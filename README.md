@@ -5,7 +5,35 @@ A collection of configurations, solution for known issues, useful commands, dail
 | Sl. no. | Issue / use case | Command / Detailed solution |
 | --- | --- | --- |
 | 1. | Nvidia drivers failed after debian kernel update | [Solution](#nvidia-driver-fixes) |
-| 2. | | |
+| 2. | Github ssh and gh setup for fish shell | [Solution](#github-ssh-setup) |
+
+
+---
+
+### Github ssh setup
+
+```bash
+# create the ssh key
+ssh-keygen -t ecdsa -b 384 -C "<email>"
+
+# generate C-shell standard output
+eval "$(ssh-agent -c)"
+
+# add to ssh agent
+ssh-add ~/.ssh/<ssh_key_name>
+
+# copy public key and add to github
+cat ~/.ssh/<ssh_key_name>
+
+# test
+ssh -vT git@github.com
+
+# ---
+# gh cli auth 
+gh auth login
+
+# choose ssh, skip, using browser, connect
+```
 
 
 ### Nvidia driver fixes
