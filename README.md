@@ -6,9 +6,22 @@ A collection of configurations, solution for known issues, useful commands, dail
 | --- | --- | --- |
 | 1. | Nvidia drivers failed after debian kernel update | [Solution](#nvidia-driver-fixes) |
 | 2. | Github ssh and gh setup for fish shell | [Solution](#github-ssh-setup) |
-
+| 3. | XFCE failsafe session restore | [Solution](#xfce-session-restore) |
+| --- | --- | --- |
 
 ---
+
+### xfce session restore
+
+If modified the `Failsafe` session for reordering the application during startup like removing **xfce4-panel** to use **polybar** we can restore that
+
+```bash
+xfconf-query -c xfce4-session -p /sessions/Failsafe -rR
+
+# ~/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-session.xml
+
+# xfconf-query -c xfce4-session -lv | grep Failsafe
+```
 
 ### Github ssh setup
 
