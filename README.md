@@ -7,7 +7,6 @@ A collection of configurations, solution for known issues, useful commands, dail
 | 1. | Nvidia drivers failed after debian kernel update | [Solution](#nvidia-driver-fixes) |
 | 2. | Github ssh and gh setup for fish shell | [Solution](#github-ssh-setup) |
 | 3. | XFCE failsafe session restore | [Solution](#xfce-session-restore) |
-| --- | --- | --- |
 
 ---
 
